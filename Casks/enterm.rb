@@ -1,6 +1,6 @@
 cask "enterm" do
-  version "0.1.5"
-  sha256 "ec4141fa9b3d9f4eaf7f8d154bbbc296b6a2e2eb413183aff888b6ebad4c9f96"
+  version "0.1.6"
+  sha256 "93d29852dccfe8ea4d1234a9618b1703876b51c7bd5176b824b9e63f809b3a54"
 
   url "https://github.com/enmerasoftware/enterm/releases/download/v#{version}/Enterm-#{version}.dmg"
   name "Enterm"
